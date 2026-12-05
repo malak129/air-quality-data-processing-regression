@@ -132,7 +132,7 @@ python-data-processing-pipeline/
 
 ```bash
 git clone https://github.com/malak129/air-quality-data-processing-regression
-cd python-data-processing-pipeline
+cd air-quality-data-processing-regression
 python -m venv .venv
 ```
 Activate the virtual environment:
